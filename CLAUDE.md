@@ -81,4 +81,4 @@ Personal Jekyll blog hosted on GitHub Pages at https://craigmcn.ca.
 - A Cache Rule on the `craigmcn.ca` zone makes the hostname cache-eligible (without it every response was `cf-cache-status: DYNAMIC`)
 - Keys are case-sensitive: `img/Samsung_Galaxy_S3_review_01-580-100.jpg` and `.JPG` are both stored (identical content) — macOS downloads collapse them into one file
 - Local backup: `~/Web/Archive/cdn-craigmcn-ca` (2026-11-16)
-- **Pending cleanup:** remove the alias from and disable CloudFront distribution `E1DMGHEFNCGGE6`, then delete S3 bucket `s3.craigmcn.ca` (rollback until then: re-point the `cdn` CNAME to `dv8b8dkxht4vb.cloudfront.net`); remove test custom domain `cdn-r2.craigmcn.ca`
+- Old AWS origin removed 2026-12-09 (CloudFront `E1DMGHEFNCGGE6`, S3 `s3.craigmcn.ca` and its ACM cert deleted), so there is no AWS rollback path; the local backup above is the only copy outside R2
