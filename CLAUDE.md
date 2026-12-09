@@ -74,8 +74,8 @@ Personal Jekyll blog hosted on GitHub Pages at https://craigmcn.ca.
 ## CDN (`cdn.craigmcn.ca`)
 
 - Served from **Cloudflare R2** bucket `cdn-craigmcn-ca` via an R2 custom domain (migrated from AWS CloudFront + S3 `s3.craigmcn.ca` on 2026-11-16); posts link to `https://cdn.craigmcn.ca/img/...`
-- Upload with the AWS CLI `r2` profile (object read/write token only — bucket settings like CORS must be changed in the dashboard):
-  `aws s3 cp <file> s3://cdn-craigmcn-ca/img/ --profile r2 --endpoint-url https://04020f0e4c7ba4d4a71941712d01e1dc.r2.cloudflarestorage.com --cache-control "public, max-age=2592000"`
+- Upload with the AWS CLI `r2-craigmcn-ca` profile (R2 token `r2-craigmcn-ca`: object read/write on this bucket only — bucket settings like CORS must be changed in the dashboard):
+  `aws s3 cp <file> s3://cdn-craigmcn-ca/img/ --profile r2-craigmcn-ca --endpoint-url https://04020f0e4c7ba4d4a71941712d01e1dc.r2.cloudflarestorage.com --cache-control "public, max-age=2592000"`
   - Set `AWS_REQUEST_CHECKSUM_CALCULATION=when_required` if the CLI errors on checksums
 - CORS allows GET/HEAD from `https://craigmcn.ca` and `http://127.0.0.1:4000`
 - A Cache Rule on the `craigmcn.ca` zone makes the hostname cache-eligible (without it every response was `cf-cache-status: DYNAMIC`)
