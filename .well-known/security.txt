@@ -1,4 +1,4 @@
 Contact: mailto:craig@craigmcn.ca
-Expires: 2026-12-31T23:59:00Z
+Expires: 2027-12-01T00:00:00Z
 Canonical: https://craigmcn.ca/.well-known/security.txt
 Preferred-Languages: en
