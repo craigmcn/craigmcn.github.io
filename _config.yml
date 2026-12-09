@@ -24,3 +24,5 @@ plugins:
 - jekyll-redirect-from
 exclude:
 - vendor
+include:
+- .well-known
