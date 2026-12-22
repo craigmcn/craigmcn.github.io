@@ -6,7 +6,7 @@ layout: page
 
 <form id="contact-form" action="https://formspree.io/f/mnjyygrj" method="POST" style="width:66.667%">
   <p class="field-wrapper">
-    <span class="sr-only">If you are human, please leave this field blank.</span>
+    <span class="visually-hidden">If you are human, please leave this field blank.</span>
     <input type="text" name="_gotcha" tabindex="-1" autocomplete="nope" />
   </p>
   <p>
