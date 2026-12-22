@@ -30,11 +30,16 @@ Personal Jekyll blog hosted on GitHub Pages at https://craigmcn.ca.
 - **Fixed broken site search** — `feed.json` built `title`/`excerpt`/`categories`/`tags` via raw Liquid string interpolation instead of JSON-encoding; any post excerpt containing a literal `"` (e.g. the em-dash post's `the "ChatGPT hyphen."`) produced invalid JSON, breaking `search.js`'s `fetch('/feed.json').then(r => r.json())` for every query, not just ones matching that post
   - **Fix**: switched every field to Liquid's `jsonify` filter (proper escaping; also replaces the manual category/tag loops with direct array serialization)
   - **Verified** via `mise exec -- bundle exec jekyll build` (system Ruby is 2.6.10; project needs 3.3.11, available through `mise`) — confirmed `_site/feed.json` parses as valid JSON (1132 posts) and the em-dash excerpt now escapes correctly (`\"ChatGPT hyphen.\"`)
-  - Branch: `fix/search`; not yet committed/PR'd
+  - Merged in PR #37
+
+### 2026-12-22
+- **GA4 replaces Universal Analytics** — the `analytics.js` / `UA-7177282-2` snippet (dead since UA stopped processing in July 2023) swapped for gtag.js with `G-P7R79XX6X8`
+- **`jekyll-seo-tag` enabled** — `{% seo %}` replaces the hand-written title/description/canonical/OG/Twitter tags; posts now get `og:type` article, `article:published_time` and BlogPosting JSON-LD
+- **Stopped publishing repo files** — `CLAUDE.md`, `README.md` and `Gemfile` were being served (and `/CLAUDE` was in the sitemap); `/admin/` and `/contact-thanks/` taken out of the sitemap
 
 ## Next / In Progress
 
-- **Commit + PR the `feed.json` fix** on `fix/search`
+- **Search Console follow-up after deploy** — resubmit the sitemap, request removal of `/CLAUDE` if it was indexed, run the Rich Results Test on a post, link Search Console to GA4
 - **Regular Chrome window not working** — login fails in regular Chrome but works in Incognito; suspected cause is a Chrome extension (ad blocker / privacy extension blocking the OAuth popup or `postMessage`); user is investigating
 - **Verify date format** — confirm first CMS-created post uses `-0700` timezone offset style (not `-07:00`) to match existing front matter
 
@@ -52,6 +57,13 @@ Personal Jekyll blog hosted on GitHub Pages at https://craigmcn.ca.
 - **`_posts/` root only in CMS** — year subdirectories managed manually via git
 - **No editorial workflow** — posts commit directly to `main`; future dates serve as drafts
 - **Branch protection does not block CMS** — `enforce_admins: false`; CMS authenticates as repo owner via OAuth
+
+## Analytics and SEO
+
+- GA4 measurement ID is `google_analytics` in `_config.yml`; `_includes/head.html` emits gtag.js only when `jekyll.environment == "production"` (deploy.yml sets `JEKYLL_ENV`), so local builds don't record visits
+- `jekyll-seo-tag` owns all meta/OG/Twitter/canonical tags and JSON-LD; set site-wide values (author, social links, default `image`) in `_config.yml`, per-page overrides in front matter (`description`, `image`)
+- `sitemap: false` in front matter also adds `noindex` (head.html); `admin/` is static (no front matter), so it's excluded via a `defaults` scope instead
+- `exclude:` in `_config.yml` **replaces** Jekyll's default list, so any repo-only file (docs, Gemfiles) must be listed there or it gets published
 
 ## Post organisation convention
 
