@@ -1,5 +1,5 @@
 ---
-title: The Man Who Sold the World
+title: The Man Who Sold the World (Revisited)
 date: 2026-06-22T11:45:00-07:00
 excerpt: This week's instalment of Music Monday is The Man Who Sold the World.
   The 1970 David Bowie original and a 1994 cover by Nirvana.

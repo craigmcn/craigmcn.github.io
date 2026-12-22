@@ -1,5 +1,5 @@
 ---
-title: Hallelujah
+title: Hallelujah (2)
 date: 2026-07-20T11:45:00-07:00
 excerpt: This week's instalment of Music Monday is Hallelujah. The 1984 Leonard
   Cohen original and a 1994 cover by Jeff Buckley.
