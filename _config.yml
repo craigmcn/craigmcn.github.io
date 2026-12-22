@@ -15,6 +15,27 @@ url: https://craigmcn.ca
 twitter_username: craigmcn
 github_username: craigmcn
 linkedin_username: craigmcnaughton
+google_analytics: G-P7R79XX6X8
+author: craigmcn
+twitter:
+  username: craigmcn
+  card: summary
+social:
+  name: craigmcn
+  links:
+  - https://twitter.com/craigmcn
+  - https://github.com/craigmcn
+  - https://www.linkedin.com/in/craigmcnaughton
+defaults:
+- scope:
+    path: ''
+  values:
+    image: https://res.cloudinary.com/dwhav0odz/image/upload/v1591110968/tartan_dark_reg_1x.sm_ecfrqk.jpg
+# admin/index.html has no front matter (static file), so it's kept out of the sitemap here.
+- scope:
+    path: admin
+  values:
+    sitemap: false
 markdown: kramdown
 permalink: "/:title.html"
 sass:
@@ -22,7 +43,14 @@ sass:
 plugins:
 - jekyll-sitemap
 - jekyll-redirect-from
+- jekyll-seo-tag
+# Setting exclude replaces Jekyll's defaults, so the Gemfiles are listed here too;
+# CLAUDE.md and README.md were being published (and indexed) as pages.
 exclude:
 - vendor
+- CLAUDE.md
+- README.md
+- Gemfile
+- Gemfile.lock
 include:
 - .well-known

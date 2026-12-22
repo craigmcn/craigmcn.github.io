@@ -21,7 +21,7 @@ This week’s instalment of Music Monday is [_Ace of Spades_](https://en.wikiped
 version is from a 2014 video.
 
 <div class="video-container">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/1iwC2QljLn4" frameborder="0" allowfullscreen title="Video: Ace of Spades by Motörhead"></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/3mbvWn1EY6g" frameborder="0" allowfullscreen title="Video: Ace of Spades by Motörhead"></iframe>
 </div>
 
 <div class="video-container">
