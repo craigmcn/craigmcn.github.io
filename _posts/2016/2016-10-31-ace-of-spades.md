@@ -20,7 +20,7 @@ This week’s instalment of Music Monday is [_Ace of Spades_](https://en.wikiped
 This just came up in my Facebook feed. I think it&#8217;s a good Hallowe&#8217;en tune. Although I suppose maybe _Thriller_ would be more appropriate.
 
 <div class="video-container">
-  <iframe width="560" height="315" src="https://www.youtube.com/embed/eBIa0o36pP" frameborder="0" allowfullscreen></iframe>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/3mbvWn1EY6g" frameborder="0" allowfullscreen></iframe>
 </div>
 
 <div class="video-container">
