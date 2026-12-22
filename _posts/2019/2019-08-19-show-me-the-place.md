@@ -25,5 +25,5 @@ version is from a 2016 album for the [Polaris music prize](https://polarismusicp
 </div>
 
 <div class="video-container">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/COVER_ID" frameborder="0" allowfullscreen title="Video: Show Me the Place by Zaki Ibrahim"></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/zLtGOnC3CQE" frameborder="0" allowfullscreen title="Video: Show Me the Place by Zaki Ibrahim"></iframe>
 </div>

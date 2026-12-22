@@ -6,3 +6,6 @@ _site
 sources
 .vscode
 Gemfile.lock
+
+.frontmatter/
+/frontmatter.json

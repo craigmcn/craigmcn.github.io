@@ -26,5 +26,5 @@ version is from a 2019 performance for [CBC’s Junos 365 Sessions](https://www.
 </div>
 
 <div class="video-container">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/COVER_ID" frameborder="0" allowfullscreen title="Video: Crabbuckit by Kaia Kater"></iframe>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/bHn0nvVxXvA" frameborder="0" allowfullscreen title="Video: Crabbuckit by Kaia Kater"></iframe>
 </div>

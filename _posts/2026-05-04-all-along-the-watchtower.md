@@ -23,9 +23,9 @@ version is from their 1968 album, [Electric Ladyland](https://en.wikipedia.org/w
 Dylan recorded this in November 1967 and released it in December. Within months of hearing it, Hendrix had his version recorded and released. Dylan was so taken with Hendrix's interpretation that his own live performances ever since have followed Hendrix's arrangement, essentially making them covers of a cover. Dylan has performed it live more than 2,250 times, more than any other song in his catalogue.
 
 <div class="video-container">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/watch?v=bT7Hj-ea0VE" frameborder="0" allowfullscreen title="Video: All Along the Watchtower by Bob Dylan"></iframe>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/bT7Hj-ea0VE" frameborder="0" allowfullscreen title="Video: All Along the Watchtower by Bob Dylan"></iframe>
 </div>
 
 <div class="video-container">
-<iframe width="560" height="315" src="https://www.youtube.com/embed/watch?v=TLV4_xaYynY" frameborder="0" allowfullscreen title="Video: All Along the Watchtower by The Jimi Hendrix Experience"></iframe>
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/TLV4_xaYynY" frameborder="0" allowfullscreen title="Video: All Along the Watchtower by The Jimi Hendrix Experience"></iframe>
 </div>
